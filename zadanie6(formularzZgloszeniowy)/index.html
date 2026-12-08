@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <label for="">imie</label>
+        <input type="text" name="" id="name"><br>
+        <label for="">nazwisko</label>
+        <input type="text" name="" id="nazwisko"><br>
+        <label for="">email</label>
+        <input type="email" name="" id="email"><br>
+        <select name="" id="usluga">
+            <option value="first">Strona WWW</option>
+            <option value="second">Sklep internetowy</option>
+            <option value="third">Pozycjonowanie</option>
+        </select>
+        <input type="checkbox" id="regulamin">
+        <button onclick="wyswietlanie()">Wyslij</button>
+        <p id="komunikat"></p>
+    </form>
+
+    <script>
+        
+        function wyswietlanie(){
+            let p = document.getElementById("komunikat")
+            let imie = document.getElementById("name")
+            let nazwisko = document.getElementById("nazwisko")
+            let email = document.getElementById("email")
+            let select = document.getElementById("usluga")
+            let checkbox = document.getElementById("checkbox")
+            p.textContent = imie+" "+nazwisko.toUpperCase()+email
+        }
+    </script>
+</body>
+</html>
