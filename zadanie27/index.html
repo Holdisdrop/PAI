@@ -1,0 +1,98 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body> -->
+    <!-- <input type="text" id="produkt">
+    <button onclick="dodaj()">dodaj</button>
+    <ul id="lista"></ul>
+    <p id="licznik">Liczba Produktów: 0</p> -->
+
+    <!-- <table>
+        <tr></tr>
+    </table>
+
+    <input type="number" id="n">
+    <button onclick="dodaj()">Generuj</button>
+    <div id="tabela"></div>
+
+    <script>
+        function dodaj(){
+            let n = document.getElementById("n");
+            let liczba = n.value;
+            let tabela = document.getElementById("tabela")
+            if(liczba>10){
+                alert("podaj liczbe z zakresu 1-10")
+                return;
+            }
+            let t = document.createElement("table");
+            tabela.appendChild(t);
+            tabela.innerHTML="";
+            for(let i=1;i<=n;i++){
+                let tr = document.createElement("tr")
+                tr.textContent=liczba
+                tabela.appendChild(tr);
+
+                for(let j=1;j<=n;j++){
+                    
+                    let td = document.createElement("td")
+                    td.style.border="1px solid black"
+                    td.textContent=liczba*i;
+                    tr.appendChild(td)
+                }
+                
+            }
+        }
+    </script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabliczka mnożenia</title>
+</head>
+<body>
+    <input type="number" id="n">
+    <button onclick="generuj()">Generuj</button>
+    <div id="tabela"></div>
+
+    <script>
+        function generuj(){
+            let n = document.getElementById('n').value;
+            let div = document.getElementById("tabela");
+            if(n<1||n>10){
+                div.textContent="PodAJ LICZBE OD 1 DO 10";
+                return;
+            }
+            div.innerHTML = "";
+
+            let tabela = document.createElement("table");
+            tabela.border = "1";
+
+            for(let i = 1; i <= n; i++){
+                let wiersz = document.createElement("tr");
+
+                for(let j = 1; j <= n; j++){
+
+                    let komorka = document.createElement("td");
+                    komorka.textContent = i * j;
+                    if(i==j){
+                        komorka.style.backgroundColor="LightBlue"
+                    }
+                    wiersz.appendChild(komorka);
+                }
+
+                tabela.appendChild(wiersz);
+            }
+
+            div.appendChild(tabela);
+        }
+    </script>
+</body>
+</html>

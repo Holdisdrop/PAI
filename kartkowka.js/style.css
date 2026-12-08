@@ -1,0 +1,28 @@
+.container{
+    display: grid;
+    grid-template-columns: 40% 60%;
+    grid-template-areas: 
+    "gora gora"
+    "lewo prawo"
+    "dol dol";
+}
+.gora{
+    grid-area: gora;
+    background-color: green;
+    height: 150px;
+}
+.lewo{
+    grid-area: lewo;
+    background-color: red;
+    height: 150px;
+}
+.prawo{
+    grid-area: prawo;
+    background-color: blue;
+    height: 150px;
+}
+.dol{
+    grid-area: dol;
+    background-color: orange;
+    height: 150px;
+}
